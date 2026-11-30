@@ -14,6 +14,17 @@
 - Create an Outlet in Body Component
 - Create a Footer
 
+- Create a Login Page
+- Install axios
+- to set cookies - need withCredentials: true whenver u r making API call
+- Install redux toolkit
+- Install react redux and redux toolkit
+- configureStore => Provider => createSlice => add reducer to store
+- Add redux dev tool in chrome
+- Login and check the data
+- Navbar should update ASA logs in
+- Refactor code to constants
+
 
 
 Body    
