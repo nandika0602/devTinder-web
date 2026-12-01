@@ -37,6 +37,12 @@
 - Check all the connections
 - Check all the connection requests
 
+- Accept/Reject Connection Requests
+
+- Interest/Ignore from Feed
+- Signup
+- E2E Testing
+
 Body    
     NavBar
     Route=/ => Feed
