@@ -35,7 +35,7 @@
 - Edit Profile feature, show toast
 
 - Check all the connections
-
+- Check all the connection requests
 
 Body    
     NavBar
