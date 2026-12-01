@@ -32,6 +32,10 @@
 
 - GEt the feed and add the feed in the store
 - Create User card
+- Edit Profile feature, show toast
+
+- Check all the connections
+
 
 Body    
     NavBar
