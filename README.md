@@ -30,6 +30,9 @@
 - Logout
 - Profile Page
 
+- GEt the feed and add the feed in the store
+- Create User card
+
 Body    
     NavBar
     Route=/ => Feed
