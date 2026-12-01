@@ -12,6 +12,8 @@ dist
 dist-ssr
 *.local
 
+DEPLOYMENT.md
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

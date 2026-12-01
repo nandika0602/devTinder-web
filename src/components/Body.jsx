@@ -1,6 +1,6 @@
 import { Outlet, useNavigate } from "react-router-dom";
 import NavBar from "./NavBar";
-import { useDispatch } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import { BASE_URL } from "../../utils/constants";
 import { addUser } from "../../utils/userSlice";
 import { useEffect } from "react";
