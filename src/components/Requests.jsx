@@ -3,6 +3,7 @@ import { BASE_URL } from "../../utils/constants";
 import { useDispatch, useSelector } from "react-redux";
 import { addRequests } from "../../utils/requestSlice";
 import { removeUser } from "../../utils/userSlice";
+import axios from "axios";
 
 const Requests = () => {
   const requests = useSelector((store) => store.requests);

@@ -3,6 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { BASE_URL } from "../../utils/constants";
 import { addFeed } from "../../utils/feedSlice";
 import UserCard from "./UserCard";
+import axios from "axios";
 
 const Feed = () => {
   const feed = useSelector((store) => store.feed);
