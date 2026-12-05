@@ -6,7 +6,8 @@ import axios from "axios";
 import { removeUser } from "../../utils/userSlice";
 
 const NavBar = () => {
-  const user = useSelector((store) => store.user);
+  const data = useSelector((store) => store?.user?.data ?? null);
+  const user = data?.data;
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const handleLogout = async () => {
@@ -14,7 +15,9 @@ const NavBar = () => {
       await axios.post(BASE_URL + "/logout", {}, { withCredentials: true });
       dispatch(removeUser());
       return navigate("/login");
-    } catch (err) {}
+    } catch (err) {
+      console.log(err.message);
+    }
   };
   return (
     <>

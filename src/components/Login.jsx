@@ -25,8 +25,7 @@ const Login = () => {
         },
         { withCredentials: true },
       );
-      console.log(res);
-      dispatch(addUser(res.data));
+      dispatch(addUser(res));
       navigate("/");
     } catch (err) {
       console.log(err);

@@ -12,11 +12,11 @@ const Requests = () => {
   const reviewRequest = async (status, _id) => {
     try {
       const res = await axios.post(
-        BASE_URL + "/request/review" + status + "/ " + _id,
+        BASE_URL + "/request/review/" + status + "/" + _id,
         {},
         { withCredentials: true },
-        dispatch(removeUser(_id)),
       );
+      dispatch(removeUser(res?.data?.fromUserId?._id));
     } catch (err) {
       console.log(err.message);
     }
@@ -26,7 +26,7 @@ const Requests = () => {
     try {
       const res = await axios.get(BASE_URL + "/user/requests/received", {
         withCredentials: true,
-      });
+      });      
       dispatch(addRequests(res.data.data));
     } catch (err) {
       console.log(err.message);

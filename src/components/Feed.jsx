@@ -9,14 +9,13 @@ const Feed = () => {
   const feed = useSelector((store) => store.feed);
   const dispatch = useDispatch();
   const getFeed = async () => {
-    if (feed) return;
+
+    if (feed?.length) return;
     try {
       const res = await axios.get(BASE_URL + "/feed", {
         withCredentials: true,
       });
-      console.log(res);
       dispatch(addFeed(res.data.data));
-      //55:07
     } catch (err) {
       console.log(err);
     }

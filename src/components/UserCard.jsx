@@ -3,10 +3,12 @@ import React from "react";
 import { BASE_URL } from "../../utils/constants";
 import { useDispatch } from "react-redux";
 import { removeUserFromFeed } from "../../utils/feedSlice";
+import { useLocation } from "react-router-dom";
 
 const UserCard = ({ user }) => {
   const { _id, firstName, lastName, photoUrl, age, gender, about } = user;
   const dispatch = useDispatch();
+  const { pathname } = useLocation();
 
   const handleSendRequest = async (status, userId) => {
     try {
@@ -34,20 +36,22 @@ const UserCard = ({ user }) => {
           {age && gender && <p>{age + ", " + gender}</p>}
           <p>{about}</p>
 
-          <div className="card-actions justify-end my-4">
-            <button
-              className="btn btn-primary"
-              onClick={() => handleSendRequest("ignored", _id)}
-            >
-              Ignore
-            </button>
-            <button
-              className="btn btn-secondary"
-              onClick={() => handleSendRequest("interested", _id)}
-            >
-              Interested
-            </button>
-          </div>
+          {pathname !== "/profile" && (
+            <div className="card-actions justify-end my-4">
+              <button
+                className="btn btn-primary"
+                onClick={() => handleSendRequest("ignored", _id)}
+              >
+                Ignore
+              </button>
+              <button
+                className="btn btn-secondary"
+                onClick={() => handleSendRequest("interested", _id)}
+              >
+                Interested
+              </button>
+            </div>
+          )}
         </div>
       </div>
     </div>
